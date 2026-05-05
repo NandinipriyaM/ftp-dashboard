@@ -1,0 +1,7 @@
+node_modules
+.next
+ftp-data
+.git
+README.md
+.env.example
+tests
